@@ -13,7 +13,9 @@
 
 ## ติดต่อ
 
-[<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff">
-  <img src="https://cdn.simpleicons.org/github/000000" alt="GitHub" width="32" height="32">
-</picture>](https://github.com/olympus-xi)
+<a href="https://github.com/olympus-xi">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff">
+    <img src="https://cdn.simpleicons.org/github/000000" alt="GitHub" width="32" height="32">
+  </picture>
+</a>
