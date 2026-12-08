@@ -13,4 +13,4 @@
 
 ## ติดต่อ
 
-- GitHub: [@olympus-xi](https://github.com/olympus-xi)
+[![GitHub](https://img.shields.io/badge/GitHub-olympus--xi-181717?logo=github&logoColor=white)](https://github.com/olympus-xi)
