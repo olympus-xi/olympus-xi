@@ -32,6 +32,12 @@
       <img src="https://cdn.simpleicons.org/facebook/000000" alt="Facebook" width="32" height="32">
     </picture>
   </a>
+  <a href="https://line.me/ti/p/EXpe9RS-fJ" title="LINE">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/line/ffffff">
+      <img src="https://cdn.simpleicons.org/line/000000" alt="LINE" width="32" height="32">
+    </picture>
+  </a>
   <a href="mailto:saharatyokthuan@gmail.com" title="Gmail">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gmail/ffffff">
