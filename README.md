@@ -26,4 +26,10 @@
       <img src="https://cdn.simpleicons.org/facebook/000000" alt="Facebook" width="32" height="32">
     </picture>
   </a>
+  <a href="mailto:saharatyokthuan@gmail.com" title="Gmail">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gmail/ffffff">
+      <img src="https://cdn.simpleicons.org/gmail/000000" alt="Gmail" width="32" height="32">
+    </picture>
+  </a>
 </p>
