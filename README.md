@@ -50,4 +50,10 @@
       <img src="https://cdn.simpleicons.org/gmail/000000" alt="Gmail" width="32" height="32">
     </picture>
   </a>
+  <a href="https://saharat-portfolio-saharatyokthuan-4479.vercel.app/" title="เว็บพอร์ตโฟลิโอ">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/earth.svg?color=%23ffffff">
+      <img src="https://api.iconify.design/mdi/earth.svg?color=%23000000" alt="เว็บพอร์ตโฟลิโอ" width="32" height="32">
+    </picture>
+  </a>
 </p>
