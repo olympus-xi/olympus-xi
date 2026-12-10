@@ -13,9 +13,17 @@
 
 ## ติดต่อ
 
-<a href="https://github.com/olympus-xi">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff">
-    <img src="https://cdn.simpleicons.org/github/000000" alt="GitHub" width="32" height="32">
-  </picture>
-</a>
+<p align="left">
+  <a href="https://github.com/olympus-xi" title="GitHub">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff">
+      <img src="https://cdn.simpleicons.org/github/000000" alt="GitHub" width="32" height="32">
+    </picture>
+  </a>
+  <a href="https://www.facebook.com/LikAraynah.1982" title="Facebook">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/facebook/ffffff">
+      <img src="https://cdn.simpleicons.org/facebook/000000" alt="Facebook" width="32" height="32">
+    </picture>
+  </a>
+</p>
