@@ -20,6 +20,12 @@
       <img src="https://cdn.simpleicons.org/github/000000" alt="GitHub" width="32" height="32">
     </picture>
   </a>
+  <a href="https://x.com/itsme_saharat" title="X">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/ffffff">
+      <img src="https://cdn.simpleicons.org/x/000000" alt="X" width="32" height="32">
+    </picture>
+  </a>
   <a href="https://www.facebook.com/LikAraynah.1982" title="Facebook">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/facebook/ffffff">
