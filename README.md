@@ -38,6 +38,12 @@
       <img src="https://cdn.simpleicons.org/line/000000" alt="LINE" width="32" height="32">
     </picture>
   </a>
+  <a href="https://www.linkedin.com/in/saharat-yokthuan-070080414" title="LinkedIn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/simple-icons/linkedin.svg?color=%23ffffff">
+      <img src="https://api.iconify.design/simple-icons/linkedin.svg?color=%23000000" alt="LinkedIn" width="32" height="32">
+    </picture>
+  </a>
   <a href="mailto:saharatyokthuan@gmail.com" title="Gmail">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gmail/ffffff">
