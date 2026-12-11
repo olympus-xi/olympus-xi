@@ -1,5 +1,5 @@
-<p align="left">
-  <img src="https://github.com/olympus-xi.png?size=160" alt="Saharat Yokthuan" width="120" height="120">
+<p align="center">
+  <img src="https://images.weserv.nl/?url=github.com/olympus-xi.png&amp;w=240&amp;h=240&amp;fit=cover&amp;mask=circle" alt="Saharat Yokthuan" width="120" height="120">
 </p>
 
 # Saharat Yokthuan · @olympus-xi
