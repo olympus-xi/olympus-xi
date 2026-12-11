@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="https://github.com/olympus-xi.png?size=160" alt="Saharat Yokthuan" width="120" height="120">
+</p>
+
 # Saharat Yokthuan · @olympus-xi
 
 เว็บแอปและเว็บไซต์ที่ผมสร้าง — ที่รวมผลงานไว้ดูเอง
