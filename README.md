@@ -20,17 +20,12 @@
 - **งานอดิเรก:** อ่านหนังสือ, เล่นเกม
 - **คติประจำใจ:** อย่ายอมแพ้
 
-## กำลังทำ
+## 📁 โปรเจกต์
 
-| โปรเจกต์ | รายละเอียด | ภาษาที่ใช้ | ลิงก์ |
-|---|---|---|---|
-| **cash-manager** | PWA จดรายรับ–รายจ่ายส่วนตัว พร้อมแดชบอร์ดสรุปรายเดือนและ export CSV | TypeScript, SQL | [Repo](https://github.com/olympus-xi/cash-manager) |
-
-## ผลงาน
-
-| โปรเจกต์ | รายละเอียด | ภาษาที่ใช้ | ลิงก์ |
-|---|---|---|---|
-| **saharat-portfolio** | เว็บพอร์ตโฟลิโอหน้าเดียว | HTML, CSS | [Repo](https://github.com/olympus-xi/saharat-portfolio) · [เว็บจริง](https://saharat-portfolio-saharatyokthuan-4479.vercel.app/) |
+| โปรเจกต์ | รายละเอียด | ภาษาที่ใช้ | สถานะ | ลิงก์ |
+|---|---|---|---|---|
+| **cash-manager** | PWA จดรายรับ–รายจ่ายส่วนตัว พร้อมแดชบอร์ดสรุปรายเดือนและ export CSV | TypeScript, SQL | 🚧 กำลังทำ | [Repo](https://github.com/olympus-xi/cash-manager) |
+| **saharat-portfolio** | เว็บพอร์ตโฟลิโอหน้าเดียว | HTML, CSS | ✅ เสร็จแล้ว | [Repo](https://github.com/olympus-xi/saharat-portfolio) · [เว็บจริง](https://saharat-portfolio-saharatyokthuan-4479.vercel.app/) |
 
 ## 📊 สถิติบน GitHub
 
