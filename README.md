@@ -38,6 +38,9 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=olympus-xi&theme=tokyonight&hide_border=true" alt="สถิติความต่อเนื่อง" />
 </p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=olympus-xi&theme=tokyonight" width="100%" alt="ภาพรวมกิจกรรม" />
+</p>
 
 ## ติดต่อ
 
