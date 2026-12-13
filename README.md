@@ -2,6 +2,11 @@
   <img src="https://files.catbox.moe/vpij6q.png" alt="Saharat Yokthuan" width="120" height="120">
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=olympus-xi&label=Profile%20Views&color=0e75b6&style=flat" alt="จำนวนผู้เข้าชม" />
+  <img src="https://img.shields.io/github/followers/olympus-xi?label=Followers&style=flat&color=0e75b6" alt="จำนวนผู้ติดตาม" />
+</p>
+
 # Saharat Yokthuan · @olympus-xi
 
 เว็บแอปและเว็บไซต์ที่ผมสร้าง — ที่รวมผลงานไว้ดูเอง
