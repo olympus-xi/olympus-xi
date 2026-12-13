@@ -64,6 +64,12 @@
       <img src="https://cdn.simpleicons.org/x/000000" alt="X" width="32" height="32">
     </picture>
   </a>
+  <a href="https://t.me/saharatyok" title="Telegram">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/telegram/ffffff">
+      <img src="https://cdn.simpleicons.org/telegram/000000" alt="Telegram" width="32" height="32">
+    </picture>
+  </a>
   <a href="https://www.facebook.com/LikAraynah.1982" title="Facebook">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/facebook/ffffff">
