@@ -41,6 +41,13 @@
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=olympus-xi&theme=tokyonight" width="100%" alt="ภาพรวมกิจกรรม" />
 </p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/olympus-xi/olympus-xi/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/olympus-xi/olympus-xi/output/github-snake.svg" />
+    <img alt="แอนิเมชันงูกินคอนทริบิวชัน" src="https://raw.githubusercontent.com/olympus-xi/olympus-xi/output/github-snake.svg" />
+  </picture>
+</p>
 
 ## ติดต่อ
 
