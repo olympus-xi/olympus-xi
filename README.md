@@ -29,6 +29,16 @@
 
 - **[saharat-portfolio](https://github.com/olympus-xi/saharat-portfolio)** — เว็บพอร์ตโฟลิโอหน้าเดียว (HTML/CSS ล้วน) · [เว็บจริง](https://saharat-portfolio-saharatyokthuan-4479.vercel.app/)
 
+## 📊 สถิติบน GitHub
+
+<p align="center">
+  <img height="165" src="https://gh-readme-stats.vercel.app/api?username=olympus-xi&show_icons=true&theme=tokyonight&hide_border=true" alt="สถิติ GitHub" />
+  <img height="165" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=olympus-xi&layout=compact&theme=tokyonight&hide_border=true" alt="ภาษาที่ใช้บ่อย" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=olympus-xi&theme=tokyonight&hide_border=true" alt="สถิติความต่อเนื่อง" />
+</p>
+
 ## ติดต่อ
 
 <p align="left">
