@@ -7,9 +7,9 @@
   <img src="https://img.shields.io/github/followers/olympus-xi?label=Followers&style=flat&color=0e75b6" alt="จำนวนผู้ติดตาม" />
 </p>
 
-# Saharat Yokthuan · @olympus-xi
+# Olympus-xi
 
-เว็บแอปและเว็บไซต์ที่ผมสร้าง — ที่รวมผลงานไว้ดูเอง
+## readme
 
 ## 👋 เกี่ยวกับฉัน
 
