@@ -26,6 +26,7 @@
 |---|---|---|---|---|
 | **cash-manager** | PWA จดรายรับ–รายจ่ายส่วนตัว พร้อมแดชบอร์ดสรุปรายเดือนและ export CSV | TypeScript, SQL | 🚧 กำลังทำ | [Repo](https://github.com/olympus-xi/cash-manager) |
 | **saharat-portfolio** | เว็บพอร์ตโฟลิโอหน้าเดียว | HTML, CSS | ✅ เสร็จแล้ว | [Repo](https://github.com/olympus-xi/saharat-portfolio) · [เว็บจริง](https://saharat-portfolio-saharatyokthuan-4479.vercel.app/) |
+| **shiftmate** | เว็บแอปจัดตารางงานพนักงานรายสัปดาห์ (Mobile-first) พร้อมโหมดเสริม Flask + SQLite | JavaScript, HTML, CSS, Python | ✅ เสร็จแล้ว | [Repo](https://github.com/olympus-xi/shiftmate) · [เว็บจริง](https://olympus-xi.github.io/shiftmate/) |
 
 ## 📊 สถิติบน GitHub
 
