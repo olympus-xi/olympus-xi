@@ -1,3 +1,4 @@
+<h1 align="center">Saharat Yokthuan</h1>
 <p align="center">
   <img src="https://files.catbox.moe/nvscv6.jpg" alt="Saharat Yokthuan" width="120" height="120">
 </p>
@@ -7,10 +8,7 @@
   <img src="https://img.shields.io/github/followers/olympus-xi?label=Followers&style=flat&color=0e75b6" alt="จำนวนผู้ติดตาม" />
 </p>
 
-# Olympus-xi
-
-## readme
-
+---
 ## 👋 เกี่ยวกับฉัน
 
 - **ชื่อ-สกุล:** สหรัฐ ยกทวน
