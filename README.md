@@ -1,6 +1,6 @@
 <h1 align="center">Saharat Yokthuan</h1>
 <p align="center">
-  <img src="https://files.catbox.moe/nvscv6.jpg" alt="Saharat Yokthuan" width="120" height="120">
+  <img src="https://files.catbox.moe/wiw4dj.jpg" alt="Saharat Yokthuan" width="120" height="120">
 </p>
 
 <p align="center">
