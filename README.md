@@ -95,6 +95,18 @@
       <img src="https://cdn.simpleicons.org/gmail/000000" alt="Gmail" width="32" height="32">
     </picture>
   </a>
+  <a href="https://discord.gg/pkHpWNN4" title="Discord">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/discord/ffffff" />
+      <img src="https://cdn.simpleicons.org/discord/000000" alt="Discord" width="32" height="32">
+    </picture>
+  </a>
+  <a href="https://www.threads.com/@saharat_yok" title="Threads">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/threads/ffffff" />
+      <img src="https://cdn.simpleicons.org/threads/000000" alt="Threads" width="32" height="32">
+    </picture>
+  </a>
   <a href="https://saharat-portfolio-saharatyokthuan-4479.vercel.app/" title="เว็บพอร์ตโฟลิโอ">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/earth.svg?color=%23ffffff" />
