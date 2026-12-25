@@ -107,6 +107,12 @@
       <img src="https://cdn.simpleicons.org/threads/000000" alt="Threads" width="32" height="32">
     </picture>
   </a>
+  <a href="https://m.twitch.tv/saharat_yok/home" title="Twitch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/twitch/ffffff" />
+      <img src="https://cdn.simpleicons.org/twitch/000000" alt="Twitch" width="32" height="32">
+    </picture>
+  </a>
   <a href="https://saharat-portfolio-saharatyokthuan-4479.vercel.app/" title="เว็บพอร์ตโฟลิโอ">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/mdi/earth.svg?color=%23ffffff" />
